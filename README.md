@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="![RT Network](https://github.com/user-attachments/assets/5cd5e82a-05d2-46dc-9141-f064e0e8b918)" alt="Logo de RT Network" width="200"/>
+  <img src="https://github.com/rtnetwork-sv/rtnetwork-sv/blob/main/RT%20Network.jpg" alt="Logo de RT Network" width="200"/>
 </p>
 
 <div align="center">
